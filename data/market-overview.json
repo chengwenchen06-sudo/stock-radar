@@ -1,50 +1,8 @@
 {
-  "generated_at": "2026-11-30T03:18:18.224927+00:00",
+  "generated_at": "2026-12-01T10:34:21.687571+00:00",
   "indices": [],
   "breadth": {},
-  "sectors_top": [
-    {
-      "name": "其他数字媒体",
-      "change_pct": 13.38
-    },
-    {
-      "name": "机床工具",
-      "change_pct": 9.28
-    },
-    {
-      "name": "视频媒体",
-      "change_pct": 8.62
-    },
-    {
-      "name": "机器人",
-      "change_pct": 8.46
-    },
-    {
-      "name": "半导体设备",
-      "change_pct": 7.61
-    }
-  ],
-  "sectors_bottom": [
-    {
-      "name": "旅游零售Ⅱ",
-      "change_pct": -1.98
-    },
-    {
-      "name": "旅游零售Ⅲ",
-      "change_pct": -1.98
-    },
-    {
-      "name": "国有大型银行Ⅲ",
-      "change_pct": -1.61
-    },
-    {
-      "name": "电信运营商",
-      "change_pct": -1.6
-    },
-    {
-      "name": "焦煤",
-      "change_pct": -1.5
-    }
-  ],
+  "sectors_top": [],
+  "sectors_bottom": [],
   "status": "failed"
 }
