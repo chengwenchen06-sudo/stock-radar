@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T03:11:17.036000+00:00",
-  "total_stories": 259,
+  "generated_at": "2026-12-06T02:50:35.010713+00:00",
+  "total_stories": 89,
   "stories": [
     {
       "story_id": "d9b1db50c6fe",
@@ -24,186 +24,6 @@
       ]
     },
     {
-      "story_id": "f162c74625de",
-      "title": "[300866 安克创新] 中国国际金融股份有限公司关于安克创新科技股份有限公司收购控股子公司少数股东股权暨关联交易的核查意见",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710181.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710181.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 95
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392913.html",
-          "published_at": "2026-12-04T20:47:51+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "b0c53a4c9268",
-      "title": "[601068 中铝国际] 中铝国际:中铝国际工程股份有限公司关于出售参股企业股权暨关联交易的公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832394442.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394442.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "bdff856c21de",
-      "title": "[123257 安克转债] 安克创新:关于收购控股子公司少数股东股权暨关联交易的公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392911.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392911.html",
-          "published_at": "2026-12-04T20:47:18+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "33fdd8c625cc",
-      "title": "[002528 *ST英飞] *ST英飞:关于公司及全资子公司英飞拓仁用召开第一次债权人会议的提示性公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392862.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392862.html",
-          "published_at": "2026-12-04T20:45:20+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "f6efaba7e1f0",
-      "title": "[001914 招商积余] 招商积余:关于参与竞买衡阳佳楚100%股权的公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392699.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392699.html",
-          "published_at": "2026-12-04T20:35:08+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "e86758393301",
-      "title": "[000404 长虹华意] 长虹华意:关于公司2025年度业绩激励基金分配实施方案暨激励对象拟以激励基金及自有资金增持公司股票的公告",
-      "label": "earnings",
-      "label_zh": "财报业绩",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392291.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392291.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "965c271ece97",
-      "title": "[000972 *ST中基] *ST中基:关于公司及子公司红色番茄第一次债权人会议召开情况及表决结果的公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392163.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392163.html",
-          "published_at": "2026-12-04T20:12:07+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
-      "story_id": "fd5827354b8f",
-      "title": "[300301 ST长方] ST长方:关于与财务投资人签署《庭外重组/重整投资协议》的公告",
-      "label": "mna",
-      "label_zh": "并购重组",
-      "importance_label": "high",
-      "importance_score": 95,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392055.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392055.html",
-          "published_at": "2026-12-04T20:04:12+00:00",
-          "importance_score": 95
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392056.html",
-          "published_at": "2026-12-04T20:04:12+00:00",
-          "importance_score": 95
-        }
-      ]
-    },
-    {
       "story_id": "c4c183285df2",
       "title": "聯合公告 - 寄發有關 (1) 建議非常重大出售事項及關連人士交易；(2) 建議特別分派及建議2026年度第二次中期分派；(3) 建議終止、建議清算、建議除牌及建議撤銷認可順豐房地產投資信託基金；及(4) 收購守則規則2註釋7的適用情況之通函",
       "label": "mna",
@@ -219,13 +39,13 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402605_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681446+00:00",
+          "published_at": "2026-12-06T02:50:14.170809+00:00",
           "importance_score": 85
         },
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402615_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681408+00:00",
+          "published_at": "2026-12-06T02:50:14.170781+00:00",
           "importance_score": 85
         }
       ]
@@ -246,7 +66,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402608_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681428+00:00",
+          "published_at": "2026-12-06T02:50:14.170799+00:00",
           "importance_score": 85
         }
       ]
@@ -267,7 +87,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402624_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681375+00:00",
+          "published_at": "2026-12-06T02:50:14.170760+00:00",
           "importance_score": 85
         }
       ]
@@ -288,7 +108,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402629_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681361+00:00",
+          "published_at": "2026-12-06T02:50:14.170751+00:00",
           "importance_score": 85
         }
       ]
@@ -309,7 +129,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402635_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681341+00:00",
+          "published_at": "2026-12-06T02:50:14.170738+00:00",
           "importance_score": 85
         }
       ]
@@ -330,7 +150,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402660_c.pdf",
-          "published_at": "2026-12-05T03:10:57.680841+00:00",
+          "published_at": "2026-12-06T02:50:14.170370+00:00",
           "importance_score": 85
         }
       ]
@@ -351,7 +171,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402603_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681452+00:00",
+          "published_at": "2026-12-06T02:50:14.170813+00:00",
           "importance_score": 75
         }
       ]
@@ -372,7 +192,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402612_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681415+00:00",
+          "published_at": "2026-12-06T02:50:14.170785+00:00",
           "importance_score": 75
         }
       ]
@@ -393,104 +213,8 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402620_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681388+00:00",
+          "published_at": "2026-12-06T02:50:14.170768+00:00",
           "importance_score": 75
-        }
-      ]
-    },
-    {
-      "story_id": "3e6b699c460e",
-      "title": "[603977 国泰集团] 江西国泰集团股份有限公司关于以集中竞价交易方式回购股份的预案",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "high",
-      "importance_score": 75,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710192.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710192.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 75
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392753.html",
-          "published_at": "2026-12-04T20:37:15+00:00",
-          "importance_score": 75
-        }
-      ]
-    },
-    {
-      "story_id": "3a506b87dbfa",
-      "title": "[002531 天顺风能] 天顺风能:关于实际控制人、董事长兼总经理被留置的公告",
-      "label": "management",
-      "label_zh": "管理层",
-      "importance_label": "high",
-      "importance_score": 75,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392680.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392680.html",
-          "published_at": "2026-12-04T20:34:12+00:00",
-          "importance_score": 75
-        }
-      ]
-    },
-    {
-      "story_id": "d73853f08c1c",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光关于第三期以集中竞价交易方式回购公司股份方案的公告",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "high",
-      "importance_score": 75,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392020.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392020.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 75
-        }
-      ]
-    },
-    {
-      "story_id": "3c8b735d963c",
-      "title": "[688191 智洋创新] 中原证券股份有限公司关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之上市保荐书",
-      "label": "product",
-      "label_zh": "产品业务",
-      "importance_label": "medium",
-      "importance_score": 68,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710263.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710263.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 68
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393199.html",
-          "published_at": "2026-12-04T20:59:11+00:00",
-          "importance_score": 68
         }
       ]
     },
@@ -510,7 +234,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402607_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681439+00:00",
+          "published_at": "2026-12-06T02:50:14.170803+00:00",
           "importance_score": 60
         }
       ]
@@ -531,7 +255,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402611_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681421+00:00",
+          "published_at": "2026-12-06T02:50:14.170795+00:00",
           "importance_score": 60
         }
       ]
@@ -552,13 +276,13 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402617_c.xlsx",
-          "published_at": "2026-12-05T03:10:57.681402+00:00",
+          "published_at": "2026-12-06T02:50:14.170777+00:00",
           "importance_score": 60
         },
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402623_c.xlsx",
-          "published_at": "2026-12-05T03:10:57.681381+00:00",
+          "published_at": "2026-12-06T02:50:14.170764+00:00",
           "importance_score": 60
         }
       ]
@@ -579,7 +303,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402619_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681395+00:00",
+          "published_at": "2026-12-06T02:50:14.170773+00:00",
           "importance_score": 60
         }
       ]
@@ -600,7 +324,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402626_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681368+00:00",
+          "published_at": "2026-12-06T02:50:14.170756+00:00",
           "importance_score": 60
         }
       ]
@@ -621,7 +345,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/gem/2026/1204/2026120402631_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681355+00:00",
+          "published_at": "2026-12-06T02:50:14.170747+00:00",
           "importance_score": 60
         }
       ]
@@ -642,7 +366,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402632_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681348+00:00",
+          "published_at": "2026-12-06T02:50:14.170743+00:00",
           "importance_score": 60
         }
       ]
@@ -663,7 +387,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/gem/2026/1204/2026120402637_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681334+00:00",
+          "published_at": "2026-12-06T02:50:14.170734+00:00",
           "importance_score": 60
         }
       ]
@@ -684,7 +408,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402638_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681327+00:00",
+          "published_at": "2026-12-06T02:50:14.170729+00:00",
           "importance_score": 60
         }
       ]
@@ -705,7 +429,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402641_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681320+00:00",
+          "published_at": "2026-12-06T02:50:14.170725+00:00",
           "importance_score": 60
         }
       ]
@@ -726,7 +450,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/gem/2026/1204/2026120402643_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681312+00:00",
+          "published_at": "2026-12-06T02:50:14.170720+00:00",
           "importance_score": 60
         }
       ]
@@ -747,7 +471,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402645_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681303+00:00",
+          "published_at": "2026-12-06T02:50:14.170714+00:00",
           "importance_score": 60
         }
       ]
@@ -768,7 +492,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402646_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681294+00:00",
+          "published_at": "2026-12-06T02:50:14.170687+00:00",
           "importance_score": 60
         }
       ]
@@ -789,7 +513,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402649_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681284+00:00",
+          "published_at": "2026-12-06T02:50:14.170679+00:00",
           "importance_score": 60
         }
       ]
@@ -810,7 +534,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402651_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681277+00:00",
+          "published_at": "2026-12-06T02:50:14.170674+00:00",
           "importance_score": 60
         }
       ]
@@ -831,7 +555,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402653_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681268+00:00",
+          "published_at": "2026-12-06T02:50:14.170670+00:00",
           "importance_score": 60
         }
       ]
@@ -852,7 +576,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402655_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681260+00:00",
+          "published_at": "2026-12-06T02:50:14.170665+00:00",
           "importance_score": 60
         }
       ]
@@ -873,7 +597,7 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402657_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681251+00:00",
+          "published_at": "2026-12-06T02:50:14.170659+00:00",
           "importance_score": 60
         }
       ]
@@ -894,2830 +618,28 @@
         {
           "source": "港交所披露",
           "url": "/listedco/listconews/sehk/2026/1204/2026120402659_c.pdf",
-          "published_at": "2026-12-05T03:10:57.681237+00:00",
+          "published_at": "2026-12-06T02:50:14.170650+00:00",
           "importance_score": 60
         }
       ]
     },
     {
-      "story_id": "e3e9f164f979",
-      "title": "[601788 光大证券] 光大证券:光大证券股份有限公司重大诉讼进展公告",
+      "story_id": "aa1e67d605e2",
+      "title": "[300218 安利股份] 安利股份:2026年12月4日投资者关系活动记录表",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612051832397194.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612051832397194.html",
-          "published_at": "2026-12-05T00:44:21+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710417.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ec327d03d9f9",
-      "title": "[002926 华西证券] 华西证券:重大诉讼进展公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612051832396947.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612051832396947.html",
-          "published_at": "2026-12-05T00:17:08+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710415.pdf",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "8a4f98bc218f",
-      "title": "[000750 国海证券] 国海证券:国海证券股份有限公司诉讼事项进展公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612051832396946.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612051832396946.html",
-          "published_at": "2026-12-05T00:17:08+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710416.pdf",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "86405b5703fd",
-      "title": "[300716 *ST泉为] 关于公司接受现金捐赠的公告（三）",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710406.pdf",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710406.pdf",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832396205.html",
-          "published_at": "2026-12-04T23:12:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "7b6cf568e2ce",
-      "title": "[603169 兰石重装] 甘肃国投关于《兰石重装股票交易异常波动问询函》的回函",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710325.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710325.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832395197.html",
-          "published_at": "2026-12-04T22:02:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "331a7008d2b9",
-      "title": "[603169 兰石重装] 兰石集团关于对《兰石重装关于股票交易异常波动的问询函》的回函",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710324.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710324.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832395196.html",
-          "published_at": "2026-12-04T22:02:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "120cce0a4714",
-      "title": "[603169 兰石重装] 兰石重装股票交易异常波动公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710323.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710323.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832395195.html",
-          "published_at": "2026-12-04T22:02:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "eb1232d98c22",
-      "title": "[601068 中铝国际] 中铝国际工程股份有限公司关于出售参股企业股权暨关联交易的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710291.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710291.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f773a6045042",
-      "title": "[601068 中铝国际] 中铝国际工程股份有限公司关于控股股东增持公司股份计划的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710290.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710290.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394441.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ca206bae1a66",
-      "title": "[601068 中铝国际] 云南临双高速公路有限公司审计报告及模拟财务报表",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710289.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710289.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394444.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "69c146c182db",
-      "title": "[601068 中铝国际] 中铝国际工程股份有限公司第五届董事会独立董事专门会议第五次会议决议",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710288.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710288.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394445.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "cbfb690406bd",
-      "title": "[601068 中铝国际] 中铝国际工程股份有限公司第五届董事会第十三次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710287.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710287.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394443.html",
-          "published_at": "2026-12-04T21:40:24+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0b48d01b0935",
-      "title": "[601068 中铝国际] 云南临云高速公路有限公司审计报告及模拟财务报表",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710286.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710286.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394440.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "39c4289ca2d9",
-      "title": "[601068 中铝国际] 云南宁永高速公路有限公司审计报告及模拟财务报表",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710285.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710285.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394446.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ac88602d0519",
-      "title": "[601068 中铝国际] 中铝国际工程股份有限公司关于对参股企业云南宁永高速公路有限公司、云南临云高速公路有限公司、云南临双高速公路有限公司出具差额补足承诺函、还款承诺函的进展暨解除公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710284.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710284.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394447.html",
-          "published_at": "2026-12-04T21:40:22+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a44ec585fe37",
-      "title": "[300682 朗新科技] 关于召开2026年第三次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 4,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710267.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710267.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394157.html",
-          "published_at": "2026-12-04T21:35:09+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392744.html",
-          "published_at": "2026-12-04T20:36:08+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392100.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "9c7ce716b848",
-      "title": "[300682 朗新科技] 第五届董事会第七次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710266.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710266.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832394158.html",
-          "published_at": "2026-12-04T21:35:09+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0969d617ed9e",
-      "title": "[603501 豪威集团] 关于收到上海证券交易所关于购买资产相关事项的监管问询函的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710264.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710264.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393483.html",
-          "published_at": "2026-12-04T21:09:30+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f0a8441fc700",
-      "title": "[688191 智洋创新] 立信会计师事务所（特殊普通合伙）关于智洋创新科技股份有限公司向特定对象发行股票申请文件的审核问询函的回复",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710262.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710262.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393200.html",
-          "published_at": "2026-12-04T20:59:13+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "2ceb3c5581e0",
-      "title": "[688191 智洋创新] 中原证券股份有限公司关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之发行保荐书",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710261.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710261.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393198.html",
-          "published_at": "2026-12-04T20:59:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "dfbe15c8bc2a",
-      "title": "[688191 智洋创新] 北京德和衡律师事务所关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之补充法律意见书（一）",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710260.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710260.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393202.html",
-          "published_at": "2026-12-04T20:59:13+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "104be3de16d8",
-      "title": "[688191 智洋创新] 2026年度向特定对象发行A股股票募集说明书（申报稿）",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710259.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710259.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393203.html",
-          "published_at": "2026-12-04T20:59:13+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "317c331eb502",
-      "title": "[688191 智洋创新] 关于2026年度向特定对象发行A股股票申请文件的审核问询函回复及募集说明书等申请文件修订的提示性公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710258.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710258.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393201.html",
-          "published_at": "2026-12-04T20:59:13+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e039c5a973cc",
-      "title": "[688191 智洋创新] 关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票申请文件的审核问询函的回复",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710257.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710257.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393197.html",
-          "published_at": "2026-12-04T20:59:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "d8f1cc78ff9c",
-      "title": "[688981 中芯国际] 港股公告：证券变动月报表",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710222.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710222.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832393192.html",
-          "published_at": "2026-12-04T20:58:36+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "5368e3221702",
-      "title": "[603977 国泰集团] 江西国泰集团股份有限公司关于全资子公司江西新余国泰特种化工有限责任公司投资民爆产品智能化生产线建设项目的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710191.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710191.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392754.html",
-          "published_at": "2026-12-04T20:37:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "aff7817b8574",
-      "title": "[603977 国泰集团] 江西国泰集团股份有限公司第七届董事会第六次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710190.PDF",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "巨潮资讯公告",
-          "url": "http://static.cninfo.com.cn/finalpage/2026-12-05/1225710190.PDF",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392755.html",
-          "published_at": "2026-12-04T20:37:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0833d1a00ef6",
-      "title": "[123257 安克转债] 安克创新:第四届董事会第十五次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392910.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392910.html",
-          "published_at": "2026-12-04T20:47:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "162de86e226c",
-      "title": "[300866 安克创新] 安克创新:关于2026年度增加外汇套期保值业务额度的可行性分析报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392915.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392915.html",
-          "published_at": "2026-12-04T20:47:51+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ec19acca54ad",
-      "title": "[300866 安克创新] 安克创新:战略与可持续发展委员会工作规则(2026年12月)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 5,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392909.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392909.html",
-          "published_at": "2026-12-04T20:47:51+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392916.html",
-          "published_at": "2026-12-04T20:47:18+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392859.html",
-          "published_at": "2026-12-04T20:46:45+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392856.html",
-          "published_at": "2026-12-04T20:46:45+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392863.html",
-          "published_at": "2026-12-04T20:46:15+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "8490ae302d9e",
-      "title": "[123257 安克转债] 安克创新:关于职工代表董事辞任、选举第四届董事会职工代表董事及补选董事会薪酬与考核委员会委员的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392912.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392912.html",
-          "published_at": "2026-12-04T20:47:51+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "3a720ffafe37",
-      "title": "[123257 安克转债] 安克创新:第四届董事会独立董事专门会议第二次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392857.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392857.html",
-          "published_at": "2026-12-04T20:46:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "3decdaea8531",
-      "title": "[300866 安克创新] 安克创新:中国国际金融股份有限公司关于安克创新科技股份有限公司2026年度增加外汇套期保值业务额度的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392865.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392865.html",
-          "published_at": "2026-12-04T20:46:45+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "1acb22e236cf",
-      "title": "[123257 安克转债] 安克创新:关于2026年度增加外汇套期保值业务额度的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392864.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392864.html",
-          "published_at": "2026-12-04T20:46:45+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "3186adf7cd47",
-      "title": "[123257 安克转债] 安克创新:关于召开2026年第四次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392861.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392861.html",
-          "published_at": "2026-12-04T20:46:45+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a6db00c6c205",
-      "title": "[002528 *ST英飞] *ST英飞:深圳英飞拓科技股份有限公司重整计划(草案)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392908.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392908.html",
-          "published_at": "2026-12-04T20:46:19+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392914.html",
-          "published_at": "2026-12-04T20:46:19+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "6cfca6858270",
-      "title": "[123257 安克转债] 安克创新:关于注册资本变更、董事会战略委员会更名暨修订《公司章程》及相应制度的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392858.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392858.html",
-          "published_at": "2026-12-04T20:46:15+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "c41040dd9ecf",
-      "title": "[002528 *ST英飞] *ST英飞:关于公司股票交易异常波动暨风险提示的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392860.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392860.html",
-          "published_at": "2026-12-04T20:45:20+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "b30f1307a858",
-      "title": "[002891 中宠股份] 中宠股份:关于收到山东证监局警示函的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392829.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392829.html",
-          "published_at": "2026-12-04T20:42:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "618ceb730073",
-      "title": "[001914 招商积余] 招商积余:关于2026年度董事、高级管理人员薪酬方案的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392745.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392745.html",
-          "published_at": "2026-12-04T20:36:08+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "9ad44157f50f",
-      "title": "[300308 中际旭创] 中际旭创:H股公告(翌日披露报表)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392681.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392681.html",
-          "published_at": "2026-12-04T20:35:12+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392040.html",
-          "published_at": "2026-12-04T20:06:54+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "741ae784bd6c",
-      "title": "[000796 凯撒旅业] 凯撒旅业:详式权益变动报告书",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392597.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392597.html",
-          "published_at": "2026-12-04T20:30:09+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ec842eecec15",
-      "title": "[000796 凯撒旅业] 凯撒旅业:关于控股股东及其一致行动人权益变动触及5%整数倍暨增持股份计划实施期限过半的提示性公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392599.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392599.html",
-          "published_at": "2026-12-04T20:30:09+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "5069c88a7b34",
-      "title": "[000796 凯撒旅业] 凯撒旅业:长城证券股份有限公司关于凯撒旅业集团股份有限公司详式权益变动报告书之财务顾问核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392598.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392598.html",
-          "published_at": "2026-12-04T20:30:09+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f2d552dd5c9e",
-      "title": "[113708 曙26转债] 中科曙光:中科曙光第六届董事会第八次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392387.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392387.html",
-          "published_at": "2026-12-04T20:21:58+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "22656adb7275",
-      "title": "[603019 中科曙光] 中科曙光:中科曙光关于董事会提议向下修正“曙26转债”转股价格的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392388.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392388.html",
-          "published_at": "2026-12-04T20:21:54+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "c15699612ca3",
-      "title": "[113708 曙26转债] 中科曙光:中科曙光关于调整2026年度部分日常关联交易预计额度及2027年度日常关联交易预计的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392389.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392389.html",
-          "published_at": "2026-12-04T20:21:54+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "cf479e0cb0c5",
-      "title": "[603019 中科曙光] 中科曙光:中信证券股份有限公司关于曙光信息产业股份有限公司调整2026年度部分日常关联交易预计额度及2027年度日常关联交易预计的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392384.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392384.html",
-          "published_at": "2026-12-04T20:21:52+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "b6e95a018153",
-      "title": "[113708 曙26转债] 中科曙光:中科曙光关于聘任财务总监的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392385.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392385.html",
-          "published_at": "2026-12-04T20:21:52+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "57ae70420e87",
-      "title": "[113708 曙26转债] 中科曙光:中科曙光关于召开2026年第三次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392386.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392386.html",
-          "published_at": "2026-12-04T20:21:52+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "398944da7a1a",
-      "title": "[113708 曙26转债] 中科曙光:中科曙光2027年度“提质增效重回报”行动方案暨2026年度行动评估报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392383.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392383.html",
-          "published_at": "2026-12-04T20:21:52+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "cff8acb5283c",
-      "title": "[603988 中电电机] 中电电机:中电电机关于5%以上股东权益变动触及1%刻度的提示性公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392376.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392376.html",
-          "published_at": "2026-12-04T20:20:58+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "2d911107e81e",
-      "title": "[000404 长虹华意] 长虹华意:关于预计2027年度公司及子公司开展远期外汇交易业务的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392286.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392286.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "880947ad2b19",
-      "title": "[000404 长虹华意] 长虹华意:关于对四川长虹集团财务有限公司持续风险评估报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392294.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392294.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "6cdd53450b1f",
-      "title": "[000404 长虹华意] 长虹华意:关于预计2027年度公司及子公司闲置自有资金购买理财产品的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392285.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392285.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "43c039c0f579",
-      "title": "[002226 江南化工] 江南化工:关于持股5%以上股东非公开发行可交换公司债券换股进展暨权益变动触及1%及5%整数倍的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392281.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392281.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ee23ddd4c3bd",
-      "title": "[000404 长虹华意] 长虹华意:关于为子公司提供财务资助的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392295.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392295.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "5f36d3d9d82b",
-      "title": "[002226 江南化工] 江南化工:安徽江南化工股份有限公司简式权益变动报告书",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392288.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392288.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "103d5d482880",
-      "title": "[000404 长虹华意] 长虹华意:关于开展应收账款无追索权保理业务的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392297.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392297.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "37734d082d6a",
-      "title": "[000404 长虹华意] 长虹华意:关于为子公司提供担保的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392283.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392283.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a07aa6539831",
-      "title": "[002226 江南化工] 江南化工:关于股票交易异常波动的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392296.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392296.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f5f0cc7297f0",
-      "title": "[000404 长虹华意] 长虹华意:关于预计2027年度日常关联交易的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392290.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392290.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "18a183a5e0b4",
-      "title": "[000404 长虹华意] 长虹华意:关于召开2026年第二次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392292.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392292.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f50184d636ac",
-      "title": "[000404 长虹华意] 长虹华意:关于预计2027年公司与四川长虹集团财务有限公司持续关联交易的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392282.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392282.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "31a74ecc77cd",
-      "title": "[000404 长虹华意] 长虹华意:第十届董事会2026年第六次临时会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392289.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392289.html",
-          "published_at": "2026-12-04T20:20:21+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "9df85aa07a6b",
-      "title": "[002384 东山精密] 东山精密:第七届董事会第八次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392189.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392189.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "73061f0f5247",
-      "title": "[002384 东山精密] 东山精密:国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2027年度日常关联交易额度预计的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392179.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392179.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a932b5569ee9",
-      "title": "[002384 东山精密] 东山精密:关于统一采用中国企业会计准则编制财务报告的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392182.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392182.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "173e6caf13d0",
-      "title": "[002384 东山精密] 东山精密:关于召开2026年度第四次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392188.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392188.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0548693ca0c6",
-      "title": "[002384 东山精密] 东山精密:国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司开展外汇套期保值业务的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392187.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392187.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e6b944cc138d",
-      "title": "[002384 东山精密] 东山精密:关于开展外汇套期保值业务的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392198.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392198.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "909cd04d290c",
-      "title": "[002384 东山精密] 东山精密:关于开展商品期货套期保值业务的可行性分析报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392194.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392194.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0d27aadc46e3",
-      "title": "[002384 东山精密] 东山精密:国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司2027年度对外担保额度预计的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392183.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392183.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "8eb3cede6944",
-      "title": "[002384 东山精密] 东山精密:关于2027年度日常关联交易额度预计的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392193.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392193.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "b47a04068718",
-      "title": "[002384 东山精密] 东山精密:国泰海通证券股份有限公司关于苏州东山精密制造股份有限公司开展商品期货套期保值业务的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392176.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392176.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e016fbe7f3d9",
-      "title": "[002384 东山精密] 东山精密:关于开展外汇套期保值业务的可行性分析报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392199.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392199.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "d946f8c3d4fe",
-      "title": "[002384 东山精密] 东山精密:关于变更注册资本并修订《公司章程》的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392184.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392184.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392200.html",
-          "published_at": "2026-12-04T20:15:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "42d33c7b76cb",
-      "title": "[002384 东山精密] 东山精密:关于开展商品期货套期保值业务的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392191.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392191.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "20a56d091073",
-      "title": "[002384 东山精密] 东山精密:关于对全资子公司增资的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392192.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392192.html",
-          "published_at": "2026-12-04T20:15:57+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "9822d7f19933",
-      "title": "[002384 东山精密] 东山精密:关于2027年度对外担保额度预计的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392181.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392181.html",
-          "published_at": "2026-12-04T20:15:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "10312869b001",
-      "title": "[002667 *ST威领] *ST威领:第七届董事会第二十九次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392180.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392180.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "3c55a62ca398",
-      "title": "[002667 *ST威领] *ST威领:关于拟变更会计师事务所的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392186.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392186.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "94fd0a0f3f74",
-      "title": "[002459 晶澳科技] 晶澳科技:第七届董事会第十三次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392185.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392185.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "274a8686196d",
-      "title": "[002667 *ST威领] *ST威领:关于召开2026年第六次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392190.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392190.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a80b8d4c330e",
-      "title": "[002667 *ST威领] *ST威领:关于控股股东增持股份计划实施期限过半的进展公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392195.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392195.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e08e58f936a6",
-      "title": "[002459 晶澳科技] 晶澳科技:关于不向下修正“晶澳转债”转股价格的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392177.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392177.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "900e053042fa",
-      "title": "[002667 *ST威领] *ST威领:详式权益变动报告书(山南锑金)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392197.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392197.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "234584d03302",
-      "title": "[002459 晶澳科技] 晶澳科技:关于2026年度公司提供担保的进展公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392196.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392196.html",
-          "published_at": "2026-12-04T20:14:12+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "053bb64a993c",
-      "title": "[000972 *ST中基] *ST中基:中基健康产业股份有限公司重整计划",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392161.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392161.html",
-          "published_at": "2026-12-04T20:12:07+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "fb063d4a339d",
-      "title": "[000972 *ST中基] *ST中基:新疆中基红色番茄产业有限公司重整计划",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392162.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392162.html",
-          "published_at": "2026-12-04T20:12:07+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "919ca8c153d6",
-      "title": "[000972 *ST中基] *ST中基:关于公司及子公司红色番茄重整计划获得法院裁定批准的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392164.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392164.html",
-          "published_at": "2026-12-04T20:12:07+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "6d2b65913ec4",
-      "title": "[000555 神州信息] 神州信息:股票交易异常波动公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392128.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392128.html",
-          "published_at": "2026-12-04T20:10:13+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ccc530d2908f",
-      "title": "[300868 杰美特] 杰美特:关于向银行与非银行金融机构申请综合授信额度及公司为全资子公司提供担保额度的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392104.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392104.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "885c647d1834",
-      "title": "[300868 杰美特] 杰美特:第五届董事会第二次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392103.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392103.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "2869c562fec7",
-      "title": "[300868 杰美特] 杰美特:中国国际金融股份有限公司关于深圳市杰美特科技股份有限公司变更募投项目的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392106.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392106.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "edee00bb6d6d",
-      "title": "[300868 杰美特] 杰美特:关于使用闲置募集资金进行现金管理与闲置自有资金投资理财额度及有效期的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392105.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392105.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "690b451f1c46",
-      "title": "[300868 杰美特] 杰美特:关于变更部分募投项目的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392098.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392098.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "1473718ec281",
-      "title": "[300868 杰美特] 杰美特:中国国际金融股份有限公司关于深圳市杰美特科技股份有限公司使用闲置募集资金进行现金管理与闲置自有资金进行投资理财的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392102.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392102.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "842ec5dbfef0",
-      "title": "[300868 杰美特] 杰美特:关于续聘会计师事务所的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392101.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392101.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "9d9d54880cc0",
-      "title": "[000925 众合科技] 众合科技:关于西安地铁2号线信号系统升级改造项目(设备施工)中标的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392099.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392099.html",
-          "published_at": "2026-12-04T20:06:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "b29b894479e7",
-      "title": "[002418 康盛股份] 康盛股份:关于2026年度公司担保额度预计事项的进展公告(二)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392038.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392038.html",
-          "published_at": "2026-12-04T20:02:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e3c186299cd9",
-      "title": "[002017 东信和平] 东信和平:股票交易异常波动公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392036.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392036.html",
-          "published_at": "2026-12-04T20:02:11+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "7fa0144ed8b4",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光董事会提名委员会关于第三届董事会董事候选人任职资格的审核意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392019.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392019.html",
-          "published_at": "2026-12-04T20:02:07+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "23f2ef81b588",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光第二届董事会第二十六次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392015.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392015.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "d67a544e4e23",
-      "title": "[688646 逸飞激光] 逸飞激光:第三届董事会独立董事提名人声明与承诺(黄进)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 4,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392024.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392024.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392016.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392017.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392018.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ce98fba0b794",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光关于召开2026年第二次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392025.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392025.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e6dcf3628db0",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光关于公司董事会换届选举的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392021.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392021.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "61eeed0e1e56",
-      "title": "[688646 逸飞激光] 逸飞激光:逸飞激光独立董事候选人声明与承诺(张玉兰)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832392022.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392022.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832392023.html",
-          "published_at": "2026-12-04T20:02:05+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "eca4ce523c0d",
-      "title": "[600760 中航沈飞] 中航沈飞:中航证券有限公司关于中航沈飞股份有限公司与中航工业集团财务有限责任公司签署《金融服务框架协议》暨关联交易的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 2,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391700.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391700.html",
-          "published_at": "2026-12-04T19:59:16+00:00",
-          "importance_score": 60
-        },
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391694.html",
-          "published_at": "2026-12-04T19:59:06+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "f0d12ed65b72",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司第十届董事会第三十次会议决议公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391688.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391688.html",
-          "published_at": "2026-12-04T19:59:14+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "06d6120d03ae",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司董事会秘书工作制度(2026年12月)",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391695.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391695.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "b86c19f0115f",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司董事会独立董事专门会议2026年第三次会议的审核意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391697.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391697.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0c73d3e9c8df",
-      "title": "[600760 中航沈飞] 中航沈飞:中信建投证券股份有限公司关于中航沈飞股份有限公司2026年度日常关联交易执行情况及2027年度日常关联交易预计情况的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391689.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391689.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "ffaefe6d0974",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司关于修改公司章程的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391693.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391693.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "eb77f1806497",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司关于召开2026年第三次临时股东会的通知",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391690.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391690.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a4e3e730b077",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司关于2026年度日常关联交易执行情况及2027年度日常关联交易预计情况的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391699.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391699.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "a7cfc247075e",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司关于与中国航空工业集团有限公司续签关联交易框架协议的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391698.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391698.html",
-          "published_at": "2026-12-04T19:59:10+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "fba1f52af150",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司董事会审计委员会关于第十届董事会第三十次会议相关事项的审核意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391691.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391691.html",
-          "published_at": "2026-12-04T19:59:08+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "0365e3bb9302",
-      "title": "[600760 中航沈飞] 中航沈飞:中航证券有限公司关于中航沈飞股份有限公司与中国航空工业集团有限公司续签关联交易框架协议的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391687.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391687.html",
-          "published_at": "2026-12-04T19:59:06+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "e2e25d43119a",
-      "title": "[600760 中航沈飞] 中航沈飞:中航沈飞股份有限公司关于与中航工业集团财务有限责任公司签署《金融服务框架协议》暨关联交易的公告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391692.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391692.html",
-          "published_at": "2026-12-04T19:59:06+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "5d9e603e754e",
-      "title": "[600760 中航沈飞] 中航沈飞:中航证券有限公司关于中航沈飞股份有限公司2026年度日常关联交易执行情况及2027年度日常关联交易预计情况的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391696.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391696.html",
-          "published_at": "2026-12-04T19:59:06+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "eefdeb80f109",
-      "title": "[600760 中航沈飞] 中航沈飞:中信建投证券股份有限公司关于中航沈飞股份有限公司与中国航空工业集团有限公司续签关联交易框架协议的核查意见",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
-      "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391701.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391701.html",
-          "published_at": "2026-12-04T19:59:06+00:00",
-          "importance_score": 60
-        }
-      ]
-    },
-    {
-      "story_id": "123f5ea25e5b",
-      "title": "[600985 淮北矿业] 淮北矿业:新疆兵能煤业有限责任公司新疆塔城白杨河矿区达拉布特一号煤矿采矿权评估报告",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 60,
       "source_count": 1,
-      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612041832391659.html",
+      "primary_url": "https://data.eastmoney.com/notices/detail/AN202612051832410440.html",
       "markets": [
         "cn"
       ],
       "items": [
         {
           "source": "东方财富公告",
-          "url": "https://data.eastmoney.com/notices/detail/AN202612041832391659.html",
-          "published_at": "2026-12-04T19:57:15+00:00",
+          "url": "https://data.eastmoney.com/notices/detail/AN202612051832410440.html",
+          "published_at": "2026-12-05T14:21:13+00:00",
           "importance_score": 60
         }
       ]
@@ -3738,31 +660,31 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh600156.html",
-          "published_at": "2026-12-05T14:21:00+00:00",
+          "published_at": "2026-12-06T14:21:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002959.html",
-          "published_at": "2026-12-05T13:51:00+00:00",
+          "published_at": "2026-12-06T13:51:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh600895.html",
-          "published_at": "2026-12-05T13:47:00+00:00",
+          "published_at": "2026-12-06T13:47:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz300366.html",
-          "published_at": "2026-12-05T13:05:00+00:00",
+          "published_at": "2026-12-06T13:05:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002042.html",
-          "published_at": "2026-12-05T10:52:00+00:00",
+          "published_at": "2026-12-06T10:52:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3783,7 +705,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz003040.html",
-          "published_at": "2026-12-05T13:30:00+00:00",
+          "published_at": "2026-12-06T13:30:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3804,31 +726,31 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002889.html",
-          "published_at": "2026-12-05T13:15:00+00:00",
+          "published_at": "2026-12-06T13:15:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh600839.html",
-          "published_at": "2026-12-05T13:02:00+00:00",
+          "published_at": "2026-12-06T13:02:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz000417.html",
-          "published_at": "2026-12-05T10:27:00+00:00",
+          "published_at": "2026-12-06T10:27:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002855.html",
-          "published_at": "2026-12-05T10:17:00+00:00",
+          "published_at": "2026-12-06T10:17:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh603919.html",
-          "published_at": "2026-12-05T10:15:00+00:00",
+          "published_at": "2026-12-06T10:15:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3849,31 +771,31 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh603893.html",
-          "published_at": "2026-12-05T10:08:00+00:00",
+          "published_at": "2026-12-06T10:08:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh603956.html",
-          "published_at": "2026-12-05T10:03:00+00:00",
+          "published_at": "2026-12-06T10:03:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002213.html",
-          "published_at": "2026-12-05T09:56:00+00:00",
+          "published_at": "2026-12-06T09:56:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh688262.html",
-          "published_at": "2026-12-05T09:48:00+00:00",
+          "published_at": "2026-12-06T09:48:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002708.html",
-          "published_at": "2026-12-05T09:47:00+00:00",
+          "published_at": "2026-12-06T09:47:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3894,13 +816,13 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz301225.html",
-          "published_at": "2026-12-05T10:03:00+00:00",
+          "published_at": "2026-12-06T10:03:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh603009.html",
-          "published_at": "2026-12-05T09:50:00+00:00",
+          "published_at": "2026-12-06T09:50:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3921,7 +843,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002642.html",
-          "published_at": "2026-12-05T09:57:00+00:00",
+          "published_at": "2026-12-06T09:57:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3942,25 +864,25 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002432.html",
-          "published_at": "2026-12-05T09:53:00+00:00",
+          "published_at": "2026-12-06T09:53:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002398.html",
-          "published_at": "2026-12-05T09:37:00+00:00",
+          "published_at": "2026-12-06T09:37:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002037.html",
-          "published_at": "2026-12-05T09:30:00+00:00",
+          "published_at": "2026-12-06T09:30:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz000802.html",
-          "published_at": "2026-12-05T09:30:00+00:00",
+          "published_at": "2026-12-06T09:30:00+00:00",
           "importance_score": 48
         }
       ]
@@ -3981,7 +903,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz000700.html",
-          "published_at": "2026-12-05T09:52:00+00:00",
+          "published_at": "2026-12-06T09:52:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4002,19 +924,19 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh603169.html",
-          "published_at": "2026-12-05T09:51:00+00:00",
+          "published_at": "2026-12-06T09:51:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002226.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sz002268.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4035,7 +957,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh603626.html",
-          "published_at": "2026-12-05T09:47:00+00:00",
+          "published_at": "2026-12-06T09:47:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4056,13 +978,13 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002164.html",
-          "published_at": "2026-12-05T09:47:00+00:00",
+          "published_at": "2026-12-06T09:47:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002324.html",
-          "published_at": "2026-12-05T09:33:00+00:00",
+          "published_at": "2026-12-06T09:33:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4083,7 +1005,7 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh688709.html",
-          "published_at": "2026-12-05T09:44:00+00:00",
+          "published_at": "2026-12-06T09:44:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4104,7 +1026,7 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh688081.html",
-          "published_at": "2026-12-05T09:39:00+00:00",
+          "published_at": "2026-12-06T09:39:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4125,7 +1047,7 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh688489.html",
-          "published_at": "2026-12-05T09:38:00+00:00",
+          "published_at": "2026-12-06T09:38:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4146,7 +1068,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz000670.html",
-          "published_at": "2026-12-05T09:34:00+00:00",
+          "published_at": "2026-12-06T09:34:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4167,7 +1089,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002069.html",
-          "published_at": "2026-12-05T09:31:00+00:00",
+          "published_at": "2026-12-06T09:31:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4188,7 +1110,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002767.html",
-          "published_at": "2026-12-05T09:31:00+00:00",
+          "published_at": "2026-12-06T09:31:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4209,13 +1131,13 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002017.html",
-          "published_at": "2026-12-05T09:30:00+00:00",
+          "published_at": "2026-12-06T09:30:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002104.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4236,13 +1158,13 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh603039.html",
-          "published_at": "2026-12-05T09:30:00+00:00",
+          "published_at": "2026-12-06T09:30:00+00:00",
           "importance_score": 48
         },
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz003029.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4263,7 +1185,7 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh600198.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4284,7 +1206,7 @@
         {
           "source": "AkShare 涨停池",
           "url": "https://quote.eastmoney.com/concept/sh603232.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4305,7 +1227,7 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sz002246.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
         }
       ]
@@ -4326,119 +1248,8 @@
         {
           "source": "AkShare 炸板池",
           "url": "https://quote.eastmoney.com/concept/sh605289.html",
-          "published_at": "2026-12-05T09:25:00+00:00",
+          "published_at": "2026-12-06T09:25:00+00:00",
           "importance_score": 48
-        }
-      ]
-    },
-    {
-      "story_id": "866cbdc2950f",
-      "title": "[600036] 大手笔分红，10派10.43元！600036，最新宣布！",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "medium",
-      "importance_score": 45,
-      "source_count": 2,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947976338.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947976338.html",
-          "published_at": "2026-12-04T21:10:00+00:00",
-          "importance_score": 45
-        },
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947929224.html",
-          "published_at": "2026-12-04T20:36:00+00:00",
-          "importance_score": 45
-        }
-      ]
-    },
-    {
-      "story_id": "30ffef73e6cb",
-      "title": "[600036] 万亿巨头招商银行，拟大手笔分红超263亿元",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "medium",
-      "importance_score": 45,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043948114846.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043948114846.html",
-          "published_at": "2026-12-04T20:37:00+00:00",
-          "importance_score": 45
-        }
-      ]
-    },
-    {
-      "story_id": "038128ea9034",
-      "title": "[600036] 万亿巨头，拟分红263亿元",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "medium",
-      "importance_score": 45,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947926487.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947926487.html",
-          "published_at": "2026-12-04T20:35:56+00:00",
-          "importance_score": 45
-        }
-      ]
-    },
-    {
-      "story_id": "01f09d22211a",
-      "title": "[600036] 万亿巨头公告，拟豪派超263亿元分红",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "medium",
-      "importance_score": 45,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947895596.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947895596.html",
-          "published_at": "2026-12-04T20:26:00+00:00",
-          "importance_score": 45
-        }
-      ]
-    },
-    {
-      "story_id": "af346450e2f7",
-      "title": "[600036] 招商银行拟每股派息1.043元，中期分红约263亿元",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "medium",
-      "importance_score": 45,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947886448.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947886448.html",
-          "published_at": "2026-12-04T19:58:00+00:00",
-          "importance_score": 45
         }
       ]
     },
@@ -4458,31 +1269,31 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4503,31 +1314,31 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4548,25 +1359,25 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4587,13 +1398,13 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4614,31 +1425,31 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4659,13 +1470,13 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4686,19 +1497,19 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4719,13 +1530,13 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4746,7 +1557,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4767,13 +1578,13 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4794,7 +1605,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4815,7 +1626,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4836,7 +1647,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4857,31 +1668,31 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4902,7 +1713,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4923,7 +1734,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4944,13 +1755,13 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         },
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4971,7 +1782,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -4992,7 +1803,7 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
@@ -5013,1006 +1824,343 @@
         {
           "source": "AkShare 龙虎榜",
           "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vLHBData/kind/ggtj/index.phtml",
-          "published_at": "2026-12-05T03:11:03.684201+00:00",
+          "published_at": "2026-12-06T02:50:21.982049+00:00",
           "importance_score": 30
         }
       ]
     },
     {
-      "story_id": "cf8ee8b02394",
-      "title": "[600036] 招行2026年半年度利润分配方案：每股派现1.043元，合计超263亿元",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043948030286.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043948030286.html",
-          "published_at": "2026-12-04T22:02:31+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "55d422846175",
-      "title": "[600036] 招商银行2026年半年度利润分配方案：拟10派10.43元",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947846749.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947846749.html",
-          "published_at": "2026-12-04T19:45:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "ae0fdfe2ce3e",
-      "title": "[600036] 招商银行：2026年半年度利润每股派现1.043元 合计拟派发现金红利约263.04亿元",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 2,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947828819.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947828819.html",
-          "published_at": "2026-12-04T19:30:01+00:00",
-          "importance_score": 30
-        },
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947834730.html",
-          "published_at": "2026-12-04T19:28:42+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "8101bb72ba61",
-      "title": "[601318] 12月4日24只股盘后交易额超500万元",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 2,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947740529.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947740529.html",
-          "published_at": "2026-12-04T17:14:00+00:00",
-          "importance_score": 30
-        },
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947740529.html",
-          "published_at": "2026-12-04T17:14:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "d30e3b1c2f93",
-      "title": "[600519] 食品饮料行业资金流入榜：贵州茅台、金徽酒等净流入资金居前",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947737961.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947737961.html",
-          "published_at": "2026-12-04T17:11:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "c39f2b26409c",
-      "title": "[000001] 银行行业12月4日资金流向日报",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947734414.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947734414.html",
-          "published_at": "2026-12-04T17:11:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "ad820cb0facc",
-      "title": "[688981] 75只科创板股票跻身百元股阵营",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947737274.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947737274.html",
-          "published_at": "2026-12-04T17:11:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "ad5053587817",
-      "title": "[600519] 贵州茅台股价突破1500元/股",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "http://finance.eastmoney.com/a/202612043947498681.html",
-      "markets": [
-        "cn"
-      ],
-      "items": [
-        {
-          "source": "AkShare 个股新闻",
-          "url": "http://finance.eastmoney.com/a/202612043947498681.html",
-          "published_at": "2026-12-04T10:33:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "eec7f2d30692",
-      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-      "label": "management",
-      "label_zh": "管理层",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-          "published_at": "2026-12-05T03:07:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "f18a9d50591e",
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "label": "management",
-      "label_zh": "管理层",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-          "published_at": "2026-12-04T22:49:55+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "c3471d225391",
-      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "label": "capital",
-      "label_zh": "资本运作",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-          "published_at": "2026-12-04T20:51:32+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "1457508f570c",
-      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-      "label": "management",
-      "label_zh": "管理层",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-          "published_at": "2026-12-04T16:50:00+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "632239c1d4a0",
-      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-      "label": "management",
-      "label_zh": "管理层",
-      "importance_label": "low",
-      "importance_score": 30,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-          "published_at": "2026-12-04T13:39:52+00:00",
-          "importance_score": 30
-        }
-      ]
-    },
-    {
-      "story_id": "de71dd187529",
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "story_id": "3de8502cdc4d",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 25,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-          "published_at": "2026-12-04T15:52:20+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+          "published_at": "2026-12-05T16:58:33+00:00",
           "importance_score": 25
         }
       ]
     },
     {
-      "story_id": "4fd6b6d8b312",
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "label": "market",
-      "label_zh": "大盘行情",
+      "story_id": "1b73513b0efd",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "label": "product",
+      "label_zh": "产品业务",
       "importance_label": "low",
       "importance_score": 23,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "primary_url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
       "markets": [
         "global"
       ],
       "items": [
         {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-          "published_at": "2026-12-05T02:02:00+00:00",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+          "published_at": "2026-12-05T12:15:49+00:00",
           "importance_score": 23
         }
       ]
     },
     {
-      "story_id": "1e3f5f713d03",
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "label": "market",
-      "label_zh": "大盘行情",
+      "story_id": "0c710555c273",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "label": "other",
+      "label_zh": "综合",
       "importance_label": "low",
-      "importance_score": 23,
+      "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:38:00+00:00",
-          "importance_score": 23
-        }
-      ]
-    },
-    {
-      "story_id": "50bec08409a7",
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "label": "market",
-      "label_zh": "大盘行情",
-      "importance_label": "low",
-      "importance_score": 23,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:07:00+00:00",
-          "importance_score": 23
-        }
-      ]
-    },
-    {
-      "story_id": "0297966607f1",
-      "title": "Potential government shutdown could derail holiday travel",
-      "label": "market",
-      "label_zh": "大盘行情",
-      "importance_label": "low",
-      "importance_score": 23,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-          "published_at": "2026-12-04T19:44:58+00:00",
-          "importance_score": 23
-        }
-      ]
-    },
-    {
-      "story_id": "45fa994c261a",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-          "published_at": "2026-12-05T01:45:00+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+          "published_at": "2026-12-05T21:33:46+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "2e84ce940d20",
-      "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "story_id": "34ae04537036",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "primary_url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-          "published_at": "2026-12-04T23:34:48+00:00",
+          "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+          "published_at": "2026-12-05T19:16:29+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "9530c07329b5",
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "story_id": "2d2f37b631fd",
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:30:00+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "4151c8bf4e75",
-      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:08:00+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "891d8cb383ea",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:01:00+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "404dc4b272fe",
-      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T23:00:00+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "c9b5e4b14a9d",
-      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch Real-time",
-          "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-          "published_at": "2026-12-04T22:30:00+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "745575862447",
-      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-          "published_at": "2026-12-04T22:03:36+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+          "published_at": "2026-12-05T17:47:58+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "6311db4d5bbb",
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "story_id": "d43a05002c86",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-          "published_at": "2026-12-04T21:42:58+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+          "published_at": "2026-12-05T15:23:35+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "ab7c57e5a733",
-      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "story_id": "9af1255e4682",
+      "title": "Trump names Michael Waltz as White House press secretary",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-          "published_at": "2026-12-04T21:28:07+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+          "published_at": "2026-12-05T15:01:02+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "697d085a08b6",
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "story_id": "23128d4cf94c",
+      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-          "published_at": "2026-12-04T21:24:04+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+          "published_at": "2026-12-05T15:00:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "9b4db6b1c7ae",
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "story_id": "156dd21ebdb5",
+      "title": "How new student loan limits could upend a growing healthcare profession",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-          "published_at": "2026-12-04T21:11:46+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+          "published_at": "2026-12-05T14:30:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "e0a92bb49241",
-      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "story_id": "6f8d5898f1b6",
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-          "published_at": "2026-12-04T21:05:59+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+          "published_at": "2026-12-05T14:00:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "aece5baab4c6",
-      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "story_id": "391dd6732a91",
+      "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-          "published_at": "2026-12-04T20:52:36+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
+          "published_at": "2026-12-05T13:35:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "9722020948c8",
-      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "story_id": "42ce0ba03a6b",
+      "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "primary_url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "published_at": "2026-12-04T20:44:17+00:00",
+          "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
+          "published_at": "2026-12-05T13:06:29+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "8a7d0e81b25a",
-      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "story_id": "8d00bb60e024",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-          "published_at": "2026-12-04T20:25:04+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+          "published_at": "2026-12-05T13:00:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "f2e27e750f57",
-      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "story_id": "d17b30779523",
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-          "published_at": "2026-12-04T20:11:40+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+          "published_at": "2026-12-05T12:00:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "d83ecd4ecbb4",
-      "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "story_id": "f76b77af9971",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-          "published_at": "2026-12-04T19:53:37+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+          "published_at": "2026-12-05T06:00:01+00:00",
           "importance_score": 15
         }
       ]
     },
     {
-      "story_id": "70a2d3e905c8",
-      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "story_id": "cec82ac23913",
+      "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "low",
       "importance_score": 15,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "primary_url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
       "markets": [
         "global"
       ],
       "items": [
         {
           "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-          "published_at": "2026-12-04T19:49:21+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "c246cf556219",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-          "published_at": "2026-12-04T19:28:52+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "e40f3ebbf556",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-          "published_at": "2026-12-04T19:08:18+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "eefd606b172a",
-      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
-          "published_at": "2026-12-04T18:21:51+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "49d523fc767d",
-      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-          "published_at": "2026-12-04T17:53:54+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "4ccc3e22d4b4",
-      "title": "How cryptography guards what matters most: Visualization",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-          "published_at": "2026-12-04T17:38:35+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "68ae1e4f7b6a",
-      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-          "published_at": "2026-12-04T17:20:07+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "71284cb00340",
-      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-          "published_at": "2026-12-04T15:02:30+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "a3716a7df397",
-      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-          "published_at": "2026-12-04T14:00:32+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "cf829b36aa52",
-      "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-          "published_at": "2026-12-04T13:58:13+00:00",
-          "importance_score": 15
-        }
-      ]
-    },
-    {
-      "story_id": "d4140b4e07f8",
-      "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "low",
-      "importance_score": 15,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-      "markets": [
-        "global"
-      ],
-      "items": [
-        {
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-          "published_at": "2026-12-04T11:57:37+00:00",
+          "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+          "published_at": "2026-12-05T06:00:01+00:00",
           "importance_score": 15
         }
       ]
