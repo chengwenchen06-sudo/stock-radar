@@ -1,5 +1,66 @@
 {
-  "generated_at": "2026-12-21T00:49:10.812827+00:00",
-  "total": 0,
-  "quotes": {}
+  "generated_at": "2026-12-22T02:56:12.825006+00:00",
+  "total": 10,
+  "quotes": {
+    "600519": {
+      "name": "贵州茅台",
+      "price": 1513.41,
+      "change_pct": 0.83,
+      "market": "cn"
+    },
+    "000001": {
+      "name": "平安银行",
+      "price": 11.74,
+      "change_pct": -0.25,
+      "market": "cn"
+    },
+    "000002": {
+      "name": "万  科Ａ",
+      "price": 2.87,
+      "change_pct": -3.04,
+      "market": "cn"
+    },
+    "600036": {
+      "name": "招商银行",
+      "price": 42.6,
+      "change_pct": 0.19,
+      "market": "cn"
+    },
+    "601318": {
+      "name": "中国平安",
+      "price": 53.89,
+      "change_pct": 0.15,
+      "market": "cn"
+    },
+    "300750": {
+      "name": "宁德时代",
+      "price": 210.07,
+      "change_pct": 0.61,
+      "market": "cn"
+    },
+    "688981": {
+      "name": "中芯国际",
+      "price": 116.52,
+      "change_pct": -0.62,
+      "market": "cn"
+    },
+    "002594": {
+      "name": "比亚迪",
+      "price": 75.03,
+      "change_pct": -0.2,
+      "market": "cn"
+    },
+    "000858": {
+      "name": "五 粮 液",
+      "price": 75.26,
+      "change_pct": 0.19,
+      "market": "cn"
+    },
+    "000333": {
+      "name": "美的集团",
+      "price": 92.93,
+      "change_pct": 0.9,
+      "market": "cn"
+    }
+  }
 }
